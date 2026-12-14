@@ -41,6 +41,7 @@ A curated list of awesome projects and papers for distributed training or infere
 - [exo: Run your own AI cluster at home with everyday devices 📱💻 🖥️⌚](https://github.com/exo-explore/exo)
 - [Nerlnet: A framework for research and deployment of distributed machine learning algorithms on IoT devices](https://github.com/leondavi/NErlNet)
 - [veScale: A PyTorch Native LLM Training Framework](https://github.com/volcengine/veScale)
+- [Weights-As-Compute: Open research testbed for DeepSeek V4-Flash MoE expert paging and JEDEC-calibrated DRAM/PIM simulation](https://github.com/adetion/Weights-As-Compute)
 
 ## Papers
 
